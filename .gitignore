@@ -14,3 +14,8 @@
 # Ignore all logfiles and tempfiles.
 /log/*.log
 /tmp
+temp_auto_push.bat
+temp_interactive_push.bat
+branch_structure.json
+config.bat
+node_modules
